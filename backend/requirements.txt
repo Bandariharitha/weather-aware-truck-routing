@@ -4,3 +4,5 @@ djangorestframework
 django-cors-headers
 requests
 python-dotenv
+gunicorn
+whitenoise
