@@ -30,7 +30,7 @@ import {
 
 
 
-const API_URL = "https://weather-aware-truck-routing-5vex.onrender.com/api/routes/";
+const API_URL = "http://127.0.0.1:8000/api/routes/";
 
 const ROUTE_COLORS = ["#2563eb", "#f8c964", "#0891b2"];
 
